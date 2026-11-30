@@ -1,0 +1,26 @@
+   electrolyzer                                             storage  P2X_feasible  P2X_conditional  X2P_feasible  X2P_conditional  feasible  conditional  excluded  technical  retained     rho_c  rho_c_full                gateB
+1           AEM                   Cryogenic liquid hydrogen storage             0                1             0                8         0          128     65408        0.5       1.0  0.543210    0.308642  Investigate further
+2           AWE                   Cryogenic liquid hydrogen storage             0                1             0                8         0          128     65408        0.5       1.0  0.555556    0.333333  Investigate further
+3           PEM                   Cryogenic liquid hydrogen storage             0                1             0                8         0          128     65408        0.5       1.0  0.555556    0.333333  Investigate further
+4           SOE                   Cryogenic liquid hydrogen storage             0                1             0                8         0          128     65408        0.5       1.0  0.555556    0.333333  Investigate further
+5           AEM                       High-pressure gaseous storage             9                0             9                0     65536            0         0        1.0       1.0  0.888889    0.777778  Investigate further
+6           AWE                       High-pressure gaseous storage             9                0             9                0     65536            0         0        1.0       1.0  1.000000    1.000000               Retain
+7           PEM                       High-pressure gaseous storage             9                0             9                0     65536            0         0        1.0       1.0  1.000000    1.000000               Retain
+8           SOE                       High-pressure gaseous storage             8                0             9                0     32768            0     32768        1.0       1.0  1.000000    1.000000               Retain
+9           AEM                           Lined rock cavern storage             0                0             0                0         0            0     65536        0.0       0.0  0.000000    0.000000              Exclude
+10          AWE                           Lined rock cavern storage             0                0             0                0         0            0     65536        0.0       0.0  0.000000    0.000000              Exclude
+11          PEM                           Lined rock cavern storage             0                0             0                0         0            0     65536        0.0       0.0  0.000000    0.000000              Exclude
+12          SOE                           Lined rock cavern storage             0                0             0                0         0            0     65536        0.0       0.0  0.000000    0.000000              Exclude
+13          AEM  Cryogenic liquid hydrogen storage + gaseous buffer             0                9             0                9         0        65536         0        0.5       1.0  0.543210    0.308642  Investigate further
+14          AWE  Cryogenic liquid hydrogen storage + gaseous buffer             0                9             0                9         0        65536         0        0.5       1.0  0.555556    0.333333  Investigate further
+15          PEM  Cryogenic liquid hydrogen storage + gaseous buffer             0                9             0                9         0        65536         0        0.5       1.0  0.555556    0.333333  Investigate further
+16          SOE  Cryogenic liquid hydrogen storage + gaseous buffer             0                8             0                9         0        32768     32768        0.5       1.0  0.555556    0.333333  Investigate further
+
+Combinations: {'feasible': 229376, 'conditional': 229888, 'excluded': 589312}
+Retained in baseline: 12
+              min  max       mean
+state                            
+baseline        4   12  10.222222
+favourable      4   12  10.222222
+unfavourable    3   12   4.481481
+LHS: 4000 samples, 47 attributes, 0 decisions outside bounds

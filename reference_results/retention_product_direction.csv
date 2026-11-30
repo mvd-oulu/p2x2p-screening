@@ -1,0 +1,289 @@
+config,electrolyzer,storage,pathway,product,baseline,rho,rho_full
+1,AEM,Cryogenic liquid hydrogen storage,P2X,spot,0.5,0.5432098765432098,0.30864197530864196
+1,AEM,Cryogenic liquid hydrogen storage,P2X,mFRR_up,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,mFRR_down,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,aFRR_up,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,aFRR_down,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,FCR-N,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,FCR-D_up,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,FCR-D_down,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,P2X,FFR_up,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+1,AEM,Cryogenic liquid hydrogen storage,X2P,mFRR_up,0.0,0.0,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,mFRR_down,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,aFRR_up,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,aFRR_down,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,FCR-N,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,FCR-D_up,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,FCR-D_down,0.5,0.5555555555555556,0.0
+1,AEM,Cryogenic liquid hydrogen storage,X2P,FFR_up,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+2,AWE,Cryogenic liquid hydrogen storage,P2X,mFRR_up,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,mFRR_down,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,aFRR_up,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,aFRR_down,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,FCR-N,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,FCR-D_up,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,FCR-D_down,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,P2X,FFR_up,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+2,AWE,Cryogenic liquid hydrogen storage,X2P,mFRR_up,0.0,0.0,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,mFRR_down,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,aFRR_up,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,aFRR_down,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,FCR-N,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,FCR-D_up,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,FCR-D_down,0.5,0.5555555555555556,0.0
+2,AWE,Cryogenic liquid hydrogen storage,X2P,FFR_up,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+3,PEM,Cryogenic liquid hydrogen storage,P2X,mFRR_up,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,mFRR_down,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,aFRR_up,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,aFRR_down,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,FCR-N,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,FCR-D_up,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,FCR-D_down,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,P2X,FFR_up,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+3,PEM,Cryogenic liquid hydrogen storage,X2P,mFRR_up,0.0,0.0,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,mFRR_down,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,aFRR_up,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,aFRR_down,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,FCR-N,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,FCR-D_up,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,FCR-D_down,0.5,0.5555555555555556,0.0
+3,PEM,Cryogenic liquid hydrogen storage,X2P,FFR_up,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+4,SOE,Cryogenic liquid hydrogen storage,P2X,mFRR_up,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,mFRR_down,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,aFRR_up,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,aFRR_down,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,FCR-N,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,FCR-D_up,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,FCR-D_down,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,P2X,FFR_up,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+4,SOE,Cryogenic liquid hydrogen storage,X2P,mFRR_up,0.0,0.0,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,mFRR_down,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,aFRR_up,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,aFRR_down,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,FCR-N,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,FCR-D_up,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,FCR-D_down,0.5,0.5555555555555556,0.0
+4,SOE,Cryogenic liquid hydrogen storage,X2P,FFR_up,0.5,0.5555555555555556,0.0
+5,AEM,High-pressure gaseous storage,P2X,spot,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,mFRR_up,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,mFRR_down,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,aFRR_up,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,aFRR_down,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,FCR-N,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,FCR-D_up,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,FCR-D_down,1.0,0.8888888888888888,0.7777777777777778
+5,AEM,High-pressure gaseous storage,P2X,FFR_up,1.0,0.6666666666666666,0.5555555555555556
+5,AEM,High-pressure gaseous storage,X2P,spot,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,mFRR_up,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,mFRR_down,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,aFRR_up,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,aFRR_down,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,FCR-N,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,FCR-D_up,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,FCR-D_down,1.0,1.0,1.0
+5,AEM,High-pressure gaseous storage,X2P,FFR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,spot,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,mFRR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,mFRR_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,aFRR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,aFRR_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,FCR-N,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,FCR-D_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,FCR-D_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,P2X,FFR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,spot,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,mFRR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,mFRR_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,aFRR_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,aFRR_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,FCR-N,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,FCR-D_up,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,FCR-D_down,1.0,1.0,1.0
+6,AWE,High-pressure gaseous storage,X2P,FFR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,spot,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,mFRR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,mFRR_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,aFRR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,aFRR_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,FCR-N,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,FCR-D_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,FCR-D_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,P2X,FFR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,spot,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,mFRR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,mFRR_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,aFRR_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,aFRR_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,FCR-N,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,FCR-D_up,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,FCR-D_down,1.0,1.0,1.0
+7,PEM,High-pressure gaseous storage,X2P,FFR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,spot,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,mFRR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,mFRR_down,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,aFRR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,aFRR_down,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,FCR-N,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,FCR-D_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,P2X,FCR-D_down,0.0,0.0,0.0
+8,SOE,High-pressure gaseous storage,P2X,FFR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,spot,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,mFRR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,mFRR_down,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,aFRR_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,aFRR_down,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,FCR-N,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,FCR-D_up,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,FCR-D_down,1.0,1.0,1.0
+8,SOE,High-pressure gaseous storage,X2P,FFR_up,1.0,1.0,1.0
+9,AEM,Lined rock cavern storage,P2X,spot,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,mFRR_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,mFRR_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,aFRR_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,aFRR_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,FCR-N,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,FCR-D_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,FCR-D_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,P2X,FFR_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,spot,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,mFRR_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,mFRR_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,aFRR_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,aFRR_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,FCR-N,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,FCR-D_up,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,FCR-D_down,0.0,0.0,0.0
+9,AEM,Lined rock cavern storage,X2P,FFR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,spot,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,mFRR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,mFRR_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,aFRR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,aFRR_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,FCR-N,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,FCR-D_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,FCR-D_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,P2X,FFR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,spot,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,mFRR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,mFRR_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,aFRR_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,aFRR_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,FCR-N,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,FCR-D_up,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,FCR-D_down,0.0,0.0,0.0
+10,AWE,Lined rock cavern storage,X2P,FFR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,spot,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,mFRR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,mFRR_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,aFRR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,aFRR_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,FCR-N,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,FCR-D_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,FCR-D_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,P2X,FFR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,spot,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,mFRR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,mFRR_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,aFRR_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,aFRR_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,FCR-N,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,FCR-D_up,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,FCR-D_down,0.0,0.0,0.0
+11,PEM,Lined rock cavern storage,X2P,FFR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,spot,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,mFRR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,mFRR_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,aFRR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,aFRR_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,FCR-N,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,FCR-D_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,FCR-D_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,P2X,FFR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,spot,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,mFRR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,mFRR_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,aFRR_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,aFRR_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,FCR-N,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,FCR-D_up,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,FCR-D_down,0.0,0.0,0.0
+12,SOE,Lined rock cavern storage,X2P,FFR_up,0.0,0.0,0.0
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,spot,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_up,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_down,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_up,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_down,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-N,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_up,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_down,0.5,0.5432098765432098,0.30864197530864196
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FFR_up,0.5,0.5185185185185185,0.2839506172839506
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,spot,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FCR-D_down,0.0,0.0,0.0
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X,FFR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,spot,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,mFRR_down,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,aFRR_down,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-N,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_up,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FCR-D_down,0.5,0.5555555555555556,0.3333333333333333
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P,FFR_up,0.5,0.5555555555555556,0.3333333333333333

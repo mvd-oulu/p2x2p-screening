@@ -1,0 +1,9 @@
+quantity,value
+H2 usable inventory (kg),"10,501"
+H2 injection flow (kg/h),150-210
+H2 withdrawal flow (kg/h),1035-1364
+"O2 inventory, stoichiometric (t)",83
+O2 production by electrolysis (t/h),1.19-1.67
+O2 consumption by H-APC (t/h),8.2-10.8
+"O2 storage volume at 200 bar (m3, ideal gas)",312
+H2 storage volume at 200 bar (m3),701

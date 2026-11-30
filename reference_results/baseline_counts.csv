@@ -1,0 +1,17 @@
+config,electrolyzer,storage,feasible,conditional,excluded
+1,AEM,Cryogenic liquid hydrogen storage,0,128,65408
+2,AWE,Cryogenic liquid hydrogen storage,0,128,65408
+3,PEM,Cryogenic liquid hydrogen storage,0,128,65408
+4,SOE,Cryogenic liquid hydrogen storage,0,128,65408
+5,AEM,High-pressure gaseous storage,65536,0,0
+6,AWE,High-pressure gaseous storage,65536,0,0
+7,PEM,High-pressure gaseous storage,65536,0,0
+8,SOE,High-pressure gaseous storage,32768,0,32768
+9,AEM,Lined rock cavern storage,0,0,65536
+10,AWE,Lined rock cavern storage,0,0,65536
+11,PEM,Lined rock cavern storage,0,0,65536
+12,SOE,Lined rock cavern storage,0,0,65536
+13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,0,65536,0
+14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,0,65536,0
+15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,0,65536,0
+16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,0,32768,32768

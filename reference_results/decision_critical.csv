@@ -1,0 +1,294 @@
+input,group,kind,config,electrolyzer,storage,decision,baseline,x0,plausible_lo,plausible_hi,switch_value,class_below,class_above,kappa,switch_over_x0
+AEM efficiency LHV (%),electrolyzer,ranged,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,1,AEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,1,AEM,Cryogenic liquid hydrogen storage,technical,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+AEM efficiency LHV (%),electrolyzer,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,50.0,65.0,59.90952432141685,0.5,1.0,1.0,
+"AEM ramp, consumption reduction (%/s)",electrolyzer,point,5,AEM,High-pressure gaseous storage,P2X|FFR_up,1.0,10.0,5.0,20.0,7.692307684615385,0.0,1.0,1.0,0.7692307684615385
+"AEM ramp, consumption reduction (%/s)",electrolyzer,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,10.0,5.0,20.0,7.692307684615385,0.0,0.5,1.0,0.7692307684615385
+AWE efficiency LHV (%),electrolyzer,ranged,2,AWE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,2,AWE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,2,AWE,Cryogenic liquid hydrogen storage,technical,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+AWE efficiency LHV (%),electrolyzer,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,55.0,67.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,3,PEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,3,PEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,3,PEM,Cryogenic liquid hydrogen storage,technical,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+PEM efficiency LHV (%),electrolyzer,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,52.0,65.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,4,SOE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,4,SOE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,4,SOE,Cryogenic liquid hydrogen storage,technical,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+SOE efficiency LHV (%),electrolyzer,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,55.0,70.0,59.90952432141685,0.5,1.0,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,1,AEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,1,AEM,Cryogenic liquid hydrogen storage,technical,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,2,AWE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,2,AWE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,2,AWE,Cryogenic liquid hydrogen storage,technical,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,3,PEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,3,PEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,3,PEM,Cryogenic liquid hydrogen storage,technical,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,4,SOE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,4,SOE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage: daily loss (%/d),storage,ranged,4,SOE,Cryogenic liquid hydrogen storage,technical,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,0.1,0.35,0.2994385530131005,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,0.1,0.35,0.3098465666736185,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Cryogenic liquid hydrogen storage + gaseous buffer: daily loss (%/d),storage,ranged,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,,0.1,0.35,0.32526335275549817,1.0,0.5,1.0,
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|spot,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|mFRR_up,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|mFRR_down,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|aFRR_up,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|aFRR_down,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|FCR-N,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|FCR-D_up,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|FCR-D_down,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,P2X|FFR_up,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: TRL_req,threshold,point,5,AEM,High-pressure gaseous storage,technical,1.0,6.0,5.0,7.0,7.0,1.0,0.5,1.0,1.1666666666666667
+Threshold: loss limit epsilon (%),threshold,point,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,1,AEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,1,AEM,Cryogenic liquid hydrogen storage,technical,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,2,AWE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,2,AWE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,2,AWE,Cryogenic liquid hydrogen storage,technical,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,3,PEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,3,PEM,Cryogenic liquid hydrogen storage,X2P|spot,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,3,PEM,Cryogenic liquid hydrogen storage,technical,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,4,SOE,Cryogenic liquid hydrogen storage,P2X|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,4,SOE,Cryogenic liquid hydrogen storage,X2P|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,4,SOE,Cryogenic liquid hydrogen storage,technical,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,1.0,0.5,2.0,1.1688541656666664,0.5,1.0,1.0,1.1688541656666664
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,1.0,0.5,2.0,1.1295913451538457,0.5,1.0,1.0,1.1295913451538457
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|mFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|aFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-N,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FFR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|spot,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|aFRR_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-N,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FCR-D_down,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+Threshold: loss limit epsilon (%),threshold,point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,technical,0.5,1.0,0.5,2.0,1.0760511353636362,0.5,1.0,1.0,1.0760511353636362
+H-APC hot start (min),H-APC (stress),point,5,AEM,High-pressure gaseous storage,X2P|mFRR_up,1.0,5.0,1.0,15.0,12.500000001000002,1.0,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,6,AWE,High-pressure gaseous storage,X2P|mFRR_up,1.0,5.0,1.0,15.0,12.500000001000002,1.0,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,7,PEM,High-pressure gaseous storage,X2P|mFRR_up,1.0,5.0,1.0,15.0,12.500000001000002,1.0,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,8,SOE,High-pressure gaseous storage,X2P|mFRR_up,1.0,5.0,1.0,15.0,12.500000001000002,1.0,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,5.0,1.0,15.0,12.500000001000002,0.5,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,5.0,1.0,15.0,12.500000001000002,0.5,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,5.0,1.0,15.0,12.500000001000002,0.5,0.0,1.0,2.5000000002000005
+H-APC hot start (min),H-APC (stress),point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|mFRR_up,0.5,5.0,1.0,15.0,12.500000001000002,0.5,0.0,1.0,2.5000000002000005
+H-APC ramp (%/s),H-APC (stress),point,1,AEM,Cryogenic liquid hydrogen storage,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,2,AWE,Cryogenic liquid hydrogen storage,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,3,PEM,Cryogenic liquid hydrogen storage,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,4,SOE,Cryogenic liquid hydrogen storage,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,5,AEM,High-pressure gaseous storage,X2P|FFR_up,1.0,100.0,1.0,100.0,3.8461538423076926,0.0,1.0,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,6,AWE,High-pressure gaseous storage,X2P|FFR_up,1.0,100.0,1.0,100.0,3.8461538423076926,0.0,1.0,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,7,PEM,High-pressure gaseous storage,X2P|FFR_up,1.0,100.0,1.0,100.0,3.8461538423076926,0.0,1.0,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,8,SOE,High-pressure gaseous storage,X2P|FFR_up,1.0,100.0,1.0,100.0,3.8461538423076926,0.0,1.0,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,14,AWE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,15,PEM,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924
+H-APC ramp (%/s),H-APC (stress),point,16,SOE,Cryogenic liquid hydrogen storage + gaseous buffer,X2P|FFR_up,0.5,100.0,1.0,100.0,3.8461538423076926,0.0,0.5,1.0,0.038461538423076924

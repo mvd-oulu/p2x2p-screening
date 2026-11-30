@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article given under preferred-citation."
+title: "Requirement-traced screening of Power-to-X-to-Power configurations: code and data"
+authors:
+  - family-names: "Hölsä"
+    given-names: "Aapo"
+    affiliation: "University of Oulu"
+    email: "Aapo.Holsa@oulu.fi"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Requirement-traced screening of Power-to-X-to-Power design spaces for electricity-market eligibility"
+  authors:
+    - family-names: "Hölsä"
+      given-names: "Aapo"
+    - family-names: "Banagar"
+      given-names: "Isa"
+    - family-names: "Walica"
+      given-names: "Dominik"
+    - family-names: "Archier"
+      given-names: "Jérémy"
+    - family-names: "Andwari"
+      given-names: "Amin"
+    - family-names: "Könnö"
+      given-names: "Juho"
+    - family-names: "Mikulski"
+      given-names: "Maciej"
+  journal: "Applied Energy"
+  year: 2026
+  notes: "Submitted"

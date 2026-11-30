@@ -1,0 +1,577 @@
+case,config,product,X2P,baseline
+Engine-level assumption,1,spot,0.5,0.5
+Engine-level assumption,1,mFRR_up,0.0,0.0
+Engine-level assumption,1,mFRR_down,0.5,0.5
+Engine-level assumption,1,aFRR_up,0.5,0.5
+Engine-level assumption,1,aFRR_down,0.5,0.5
+Engine-level assumption,1,FCR-N,0.5,0.5
+Engine-level assumption,1,FCR-D_up,0.5,0.5
+Engine-level assumption,1,FCR-D_down,0.5,0.5
+Engine-level assumption,1,FFR_up,0.5,0.5
+Engine-level assumption,2,spot,0.5,0.5
+Engine-level assumption,2,mFRR_up,0.0,0.0
+Engine-level assumption,2,mFRR_down,0.5,0.5
+Engine-level assumption,2,aFRR_up,0.5,0.5
+Engine-level assumption,2,aFRR_down,0.5,0.5
+Engine-level assumption,2,FCR-N,0.5,0.5
+Engine-level assumption,2,FCR-D_up,0.5,0.5
+Engine-level assumption,2,FCR-D_down,0.5,0.5
+Engine-level assumption,2,FFR_up,0.5,0.5
+Engine-level assumption,3,spot,0.5,0.5
+Engine-level assumption,3,mFRR_up,0.0,0.0
+Engine-level assumption,3,mFRR_down,0.5,0.5
+Engine-level assumption,3,aFRR_up,0.5,0.5
+Engine-level assumption,3,aFRR_down,0.5,0.5
+Engine-level assumption,3,FCR-N,0.5,0.5
+Engine-level assumption,3,FCR-D_up,0.5,0.5
+Engine-level assumption,3,FCR-D_down,0.5,0.5
+Engine-level assumption,3,FFR_up,0.5,0.5
+Engine-level assumption,4,spot,0.5,0.5
+Engine-level assumption,4,mFRR_up,0.0,0.0
+Engine-level assumption,4,mFRR_down,0.5,0.5
+Engine-level assumption,4,aFRR_up,0.5,0.5
+Engine-level assumption,4,aFRR_down,0.5,0.5
+Engine-level assumption,4,FCR-N,0.5,0.5
+Engine-level assumption,4,FCR-D_up,0.5,0.5
+Engine-level assumption,4,FCR-D_down,0.5,0.5
+Engine-level assumption,4,FFR_up,0.5,0.5
+Engine-level assumption,5,spot,1.0,1.0
+Engine-level assumption,5,mFRR_up,1.0,1.0
+Engine-level assumption,5,mFRR_down,1.0,1.0
+Engine-level assumption,5,aFRR_up,1.0,1.0
+Engine-level assumption,5,aFRR_down,1.0,1.0
+Engine-level assumption,5,FCR-N,1.0,1.0
+Engine-level assumption,5,FCR-D_up,1.0,1.0
+Engine-level assumption,5,FCR-D_down,1.0,1.0
+Engine-level assumption,5,FFR_up,1.0,1.0
+Engine-level assumption,6,spot,1.0,1.0
+Engine-level assumption,6,mFRR_up,1.0,1.0
+Engine-level assumption,6,mFRR_down,1.0,1.0
+Engine-level assumption,6,aFRR_up,1.0,1.0
+Engine-level assumption,6,aFRR_down,1.0,1.0
+Engine-level assumption,6,FCR-N,1.0,1.0
+Engine-level assumption,6,FCR-D_up,1.0,1.0
+Engine-level assumption,6,FCR-D_down,1.0,1.0
+Engine-level assumption,6,FFR_up,1.0,1.0
+Engine-level assumption,7,spot,1.0,1.0
+Engine-level assumption,7,mFRR_up,1.0,1.0
+Engine-level assumption,7,mFRR_down,1.0,1.0
+Engine-level assumption,7,aFRR_up,1.0,1.0
+Engine-level assumption,7,aFRR_down,1.0,1.0
+Engine-level assumption,7,FCR-N,1.0,1.0
+Engine-level assumption,7,FCR-D_up,1.0,1.0
+Engine-level assumption,7,FCR-D_down,1.0,1.0
+Engine-level assumption,7,FFR_up,1.0,1.0
+Engine-level assumption,8,spot,1.0,1.0
+Engine-level assumption,8,mFRR_up,1.0,1.0
+Engine-level assumption,8,mFRR_down,1.0,1.0
+Engine-level assumption,8,aFRR_up,1.0,1.0
+Engine-level assumption,8,aFRR_down,1.0,1.0
+Engine-level assumption,8,FCR-N,1.0,1.0
+Engine-level assumption,8,FCR-D_up,1.0,1.0
+Engine-level assumption,8,FCR-D_down,1.0,1.0
+Engine-level assumption,8,FFR_up,1.0,1.0
+Engine-level assumption,9,spot,0.0,0.0
+Engine-level assumption,9,mFRR_up,0.0,0.0
+Engine-level assumption,9,mFRR_down,0.0,0.0
+Engine-level assumption,9,aFRR_up,0.0,0.0
+Engine-level assumption,9,aFRR_down,0.0,0.0
+Engine-level assumption,9,FCR-N,0.0,0.0
+Engine-level assumption,9,FCR-D_up,0.0,0.0
+Engine-level assumption,9,FCR-D_down,0.0,0.0
+Engine-level assumption,9,FFR_up,0.0,0.0
+Engine-level assumption,10,spot,0.0,0.0
+Engine-level assumption,10,mFRR_up,0.0,0.0
+Engine-level assumption,10,mFRR_down,0.0,0.0
+Engine-level assumption,10,aFRR_up,0.0,0.0
+Engine-level assumption,10,aFRR_down,0.0,0.0
+Engine-level assumption,10,FCR-N,0.0,0.0
+Engine-level assumption,10,FCR-D_up,0.0,0.0
+Engine-level assumption,10,FCR-D_down,0.0,0.0
+Engine-level assumption,10,FFR_up,0.0,0.0
+Engine-level assumption,11,spot,0.0,0.0
+Engine-level assumption,11,mFRR_up,0.0,0.0
+Engine-level assumption,11,mFRR_down,0.0,0.0
+Engine-level assumption,11,aFRR_up,0.0,0.0
+Engine-level assumption,11,aFRR_down,0.0,0.0
+Engine-level assumption,11,FCR-N,0.0,0.0
+Engine-level assumption,11,FCR-D_up,0.0,0.0
+Engine-level assumption,11,FCR-D_down,0.0,0.0
+Engine-level assumption,11,FFR_up,0.0,0.0
+Engine-level assumption,12,spot,0.0,0.0
+Engine-level assumption,12,mFRR_up,0.0,0.0
+Engine-level assumption,12,mFRR_down,0.0,0.0
+Engine-level assumption,12,aFRR_up,0.0,0.0
+Engine-level assumption,12,aFRR_down,0.0,0.0
+Engine-level assumption,12,FCR-N,0.0,0.0
+Engine-level assumption,12,FCR-D_up,0.0,0.0
+Engine-level assumption,12,FCR-D_down,0.0,0.0
+Engine-level assumption,12,FFR_up,0.0,0.0
+Engine-level assumption,13,spot,0.5,0.5
+Engine-level assumption,13,mFRR_up,0.5,0.5
+Engine-level assumption,13,mFRR_down,0.5,0.5
+Engine-level assumption,13,aFRR_up,0.5,0.5
+Engine-level assumption,13,aFRR_down,0.5,0.5
+Engine-level assumption,13,FCR-N,0.5,0.5
+Engine-level assumption,13,FCR-D_up,0.5,0.5
+Engine-level assumption,13,FCR-D_down,0.5,0.5
+Engine-level assumption,13,FFR_up,0.5,0.5
+Engine-level assumption,14,spot,0.5,0.5
+Engine-level assumption,14,mFRR_up,0.5,0.5
+Engine-level assumption,14,mFRR_down,0.5,0.5
+Engine-level assumption,14,aFRR_up,0.5,0.5
+Engine-level assumption,14,aFRR_down,0.5,0.5
+Engine-level assumption,14,FCR-N,0.5,0.5
+Engine-level assumption,14,FCR-D_up,0.5,0.5
+Engine-level assumption,14,FCR-D_down,0.5,0.5
+Engine-level assumption,14,FFR_up,0.5,0.5
+Engine-level assumption,15,spot,0.5,0.5
+Engine-level assumption,15,mFRR_up,0.5,0.5
+Engine-level assumption,15,mFRR_down,0.5,0.5
+Engine-level assumption,15,aFRR_up,0.5,0.5
+Engine-level assumption,15,aFRR_down,0.5,0.5
+Engine-level assumption,15,FCR-N,0.5,0.5
+Engine-level assumption,15,FCR-D_up,0.5,0.5
+Engine-level assumption,15,FCR-D_down,0.5,0.5
+Engine-level assumption,15,FFR_up,0.5,0.5
+Engine-level assumption,16,spot,0.5,0.5
+Engine-level assumption,16,mFRR_up,0.5,0.5
+Engine-level assumption,16,mFRR_down,0.5,0.5
+Engine-level assumption,16,aFRR_up,0.5,0.5
+Engine-level assumption,16,aFRR_down,0.5,0.5
+Engine-level assumption,16,FCR-N,0.5,0.5
+Engine-level assumption,16,FCR-D_up,0.5,0.5
+Engine-level assumption,16,FCR-D_down,0.5,0.5
+Engine-level assumption,16,FFR_up,0.5,0.5
+Moderate integrated-plant case,1,spot,0.5,0.5
+Moderate integrated-plant case,1,mFRR_up,0.0,0.0
+Moderate integrated-plant case,1,mFRR_down,0.5,0.5
+Moderate integrated-plant case,1,aFRR_up,0.5,0.5
+Moderate integrated-plant case,1,aFRR_down,0.5,0.5
+Moderate integrated-plant case,1,FCR-N,0.5,0.5
+Moderate integrated-plant case,1,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,1,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,1,FFR_up,0.5,0.5
+Moderate integrated-plant case,2,spot,0.5,0.5
+Moderate integrated-plant case,2,mFRR_up,0.0,0.0
+Moderate integrated-plant case,2,mFRR_down,0.5,0.5
+Moderate integrated-plant case,2,aFRR_up,0.5,0.5
+Moderate integrated-plant case,2,aFRR_down,0.5,0.5
+Moderate integrated-plant case,2,FCR-N,0.5,0.5
+Moderate integrated-plant case,2,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,2,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,2,FFR_up,0.5,0.5
+Moderate integrated-plant case,3,spot,0.5,0.5
+Moderate integrated-plant case,3,mFRR_up,0.0,0.0
+Moderate integrated-plant case,3,mFRR_down,0.5,0.5
+Moderate integrated-plant case,3,aFRR_up,0.5,0.5
+Moderate integrated-plant case,3,aFRR_down,0.5,0.5
+Moderate integrated-plant case,3,FCR-N,0.5,0.5
+Moderate integrated-plant case,3,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,3,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,3,FFR_up,0.5,0.5
+Moderate integrated-plant case,4,spot,0.5,0.5
+Moderate integrated-plant case,4,mFRR_up,0.0,0.0
+Moderate integrated-plant case,4,mFRR_down,0.5,0.5
+Moderate integrated-plant case,4,aFRR_up,0.5,0.5
+Moderate integrated-plant case,4,aFRR_down,0.5,0.5
+Moderate integrated-plant case,4,FCR-N,0.5,0.5
+Moderate integrated-plant case,4,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,4,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,4,FFR_up,0.5,0.5
+Moderate integrated-plant case,5,spot,1.0,1.0
+Moderate integrated-plant case,5,mFRR_up,1.0,1.0
+Moderate integrated-plant case,5,mFRR_down,1.0,1.0
+Moderate integrated-plant case,5,aFRR_up,1.0,1.0
+Moderate integrated-plant case,5,aFRR_down,1.0,1.0
+Moderate integrated-plant case,5,FCR-N,1.0,1.0
+Moderate integrated-plant case,5,FCR-D_up,1.0,1.0
+Moderate integrated-plant case,5,FCR-D_down,1.0,1.0
+Moderate integrated-plant case,5,FFR_up,1.0,1.0
+Moderate integrated-plant case,6,spot,1.0,1.0
+Moderate integrated-plant case,6,mFRR_up,1.0,1.0
+Moderate integrated-plant case,6,mFRR_down,1.0,1.0
+Moderate integrated-plant case,6,aFRR_up,1.0,1.0
+Moderate integrated-plant case,6,aFRR_down,1.0,1.0
+Moderate integrated-plant case,6,FCR-N,1.0,1.0
+Moderate integrated-plant case,6,FCR-D_up,1.0,1.0
+Moderate integrated-plant case,6,FCR-D_down,1.0,1.0
+Moderate integrated-plant case,6,FFR_up,1.0,1.0
+Moderate integrated-plant case,7,spot,1.0,1.0
+Moderate integrated-plant case,7,mFRR_up,1.0,1.0
+Moderate integrated-plant case,7,mFRR_down,1.0,1.0
+Moderate integrated-plant case,7,aFRR_up,1.0,1.0
+Moderate integrated-plant case,7,aFRR_down,1.0,1.0
+Moderate integrated-plant case,7,FCR-N,1.0,1.0
+Moderate integrated-plant case,7,FCR-D_up,1.0,1.0
+Moderate integrated-plant case,7,FCR-D_down,1.0,1.0
+Moderate integrated-plant case,7,FFR_up,1.0,1.0
+Moderate integrated-plant case,8,spot,1.0,1.0
+Moderate integrated-plant case,8,mFRR_up,1.0,1.0
+Moderate integrated-plant case,8,mFRR_down,1.0,1.0
+Moderate integrated-plant case,8,aFRR_up,1.0,1.0
+Moderate integrated-plant case,8,aFRR_down,1.0,1.0
+Moderate integrated-plant case,8,FCR-N,1.0,1.0
+Moderate integrated-plant case,8,FCR-D_up,1.0,1.0
+Moderate integrated-plant case,8,FCR-D_down,1.0,1.0
+Moderate integrated-plant case,8,FFR_up,1.0,1.0
+Moderate integrated-plant case,9,spot,0.0,0.0
+Moderate integrated-plant case,9,mFRR_up,0.0,0.0
+Moderate integrated-plant case,9,mFRR_down,0.0,0.0
+Moderate integrated-plant case,9,aFRR_up,0.0,0.0
+Moderate integrated-plant case,9,aFRR_down,0.0,0.0
+Moderate integrated-plant case,9,FCR-N,0.0,0.0
+Moderate integrated-plant case,9,FCR-D_up,0.0,0.0
+Moderate integrated-plant case,9,FCR-D_down,0.0,0.0
+Moderate integrated-plant case,9,FFR_up,0.0,0.0
+Moderate integrated-plant case,10,spot,0.0,0.0
+Moderate integrated-plant case,10,mFRR_up,0.0,0.0
+Moderate integrated-plant case,10,mFRR_down,0.0,0.0
+Moderate integrated-plant case,10,aFRR_up,0.0,0.0
+Moderate integrated-plant case,10,aFRR_down,0.0,0.0
+Moderate integrated-plant case,10,FCR-N,0.0,0.0
+Moderate integrated-plant case,10,FCR-D_up,0.0,0.0
+Moderate integrated-plant case,10,FCR-D_down,0.0,0.0
+Moderate integrated-plant case,10,FFR_up,0.0,0.0
+Moderate integrated-plant case,11,spot,0.0,0.0
+Moderate integrated-plant case,11,mFRR_up,0.0,0.0
+Moderate integrated-plant case,11,mFRR_down,0.0,0.0
+Moderate integrated-plant case,11,aFRR_up,0.0,0.0
+Moderate integrated-plant case,11,aFRR_down,0.0,0.0
+Moderate integrated-plant case,11,FCR-N,0.0,0.0
+Moderate integrated-plant case,11,FCR-D_up,0.0,0.0
+Moderate integrated-plant case,11,FCR-D_down,0.0,0.0
+Moderate integrated-plant case,11,FFR_up,0.0,0.0
+Moderate integrated-plant case,12,spot,0.0,0.0
+Moderate integrated-plant case,12,mFRR_up,0.0,0.0
+Moderate integrated-plant case,12,mFRR_down,0.0,0.0
+Moderate integrated-plant case,12,aFRR_up,0.0,0.0
+Moderate integrated-plant case,12,aFRR_down,0.0,0.0
+Moderate integrated-plant case,12,FCR-N,0.0,0.0
+Moderate integrated-plant case,12,FCR-D_up,0.0,0.0
+Moderate integrated-plant case,12,FCR-D_down,0.0,0.0
+Moderate integrated-plant case,12,FFR_up,0.0,0.0
+Moderate integrated-plant case,13,spot,0.5,0.5
+Moderate integrated-plant case,13,mFRR_up,0.5,0.5
+Moderate integrated-plant case,13,mFRR_down,0.5,0.5
+Moderate integrated-plant case,13,aFRR_up,0.5,0.5
+Moderate integrated-plant case,13,aFRR_down,0.5,0.5
+Moderate integrated-plant case,13,FCR-N,0.5,0.5
+Moderate integrated-plant case,13,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,13,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,13,FFR_up,0.5,0.5
+Moderate integrated-plant case,14,spot,0.5,0.5
+Moderate integrated-plant case,14,mFRR_up,0.5,0.5
+Moderate integrated-plant case,14,mFRR_down,0.5,0.5
+Moderate integrated-plant case,14,aFRR_up,0.5,0.5
+Moderate integrated-plant case,14,aFRR_down,0.5,0.5
+Moderate integrated-plant case,14,FCR-N,0.5,0.5
+Moderate integrated-plant case,14,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,14,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,14,FFR_up,0.5,0.5
+Moderate integrated-plant case,15,spot,0.5,0.5
+Moderate integrated-plant case,15,mFRR_up,0.5,0.5
+Moderate integrated-plant case,15,mFRR_down,0.5,0.5
+Moderate integrated-plant case,15,aFRR_up,0.5,0.5
+Moderate integrated-plant case,15,aFRR_down,0.5,0.5
+Moderate integrated-plant case,15,FCR-N,0.5,0.5
+Moderate integrated-plant case,15,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,15,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,15,FFR_up,0.5,0.5
+Moderate integrated-plant case,16,spot,0.5,0.5
+Moderate integrated-plant case,16,mFRR_up,0.5,0.5
+Moderate integrated-plant case,16,mFRR_down,0.5,0.5
+Moderate integrated-plant case,16,aFRR_up,0.5,0.5
+Moderate integrated-plant case,16,aFRR_down,0.5,0.5
+Moderate integrated-plant case,16,FCR-N,0.5,0.5
+Moderate integrated-plant case,16,FCR-D_up,0.5,0.5
+Moderate integrated-plant case,16,FCR-D_down,0.5,0.5
+Moderate integrated-plant case,16,FFR_up,0.5,0.5
+mFRR boundary case,1,spot,0.5,0.5
+mFRR boundary case,1,mFRR_up,0.0,0.0
+mFRR boundary case,1,mFRR_down,0.5,0.5
+mFRR boundary case,1,aFRR_up,0.5,0.5
+mFRR boundary case,1,aFRR_down,0.5,0.5
+mFRR boundary case,1,FCR-N,0.5,0.5
+mFRR boundary case,1,FCR-D_up,0.5,0.5
+mFRR boundary case,1,FCR-D_down,0.5,0.5
+mFRR boundary case,1,FFR_up,0.0,0.5
+mFRR boundary case,2,spot,0.5,0.5
+mFRR boundary case,2,mFRR_up,0.0,0.0
+mFRR boundary case,2,mFRR_down,0.5,0.5
+mFRR boundary case,2,aFRR_up,0.5,0.5
+mFRR boundary case,2,aFRR_down,0.5,0.5
+mFRR boundary case,2,FCR-N,0.5,0.5
+mFRR boundary case,2,FCR-D_up,0.5,0.5
+mFRR boundary case,2,FCR-D_down,0.5,0.5
+mFRR boundary case,2,FFR_up,0.0,0.5
+mFRR boundary case,3,spot,0.5,0.5
+mFRR boundary case,3,mFRR_up,0.0,0.0
+mFRR boundary case,3,mFRR_down,0.5,0.5
+mFRR boundary case,3,aFRR_up,0.5,0.5
+mFRR boundary case,3,aFRR_down,0.5,0.5
+mFRR boundary case,3,FCR-N,0.5,0.5
+mFRR boundary case,3,FCR-D_up,0.5,0.5
+mFRR boundary case,3,FCR-D_down,0.5,0.5
+mFRR boundary case,3,FFR_up,0.0,0.5
+mFRR boundary case,4,spot,0.5,0.5
+mFRR boundary case,4,mFRR_up,0.0,0.0
+mFRR boundary case,4,mFRR_down,0.5,0.5
+mFRR boundary case,4,aFRR_up,0.5,0.5
+mFRR boundary case,4,aFRR_down,0.5,0.5
+mFRR boundary case,4,FCR-N,0.5,0.5
+mFRR boundary case,4,FCR-D_up,0.5,0.5
+mFRR boundary case,4,FCR-D_down,0.5,0.5
+mFRR boundary case,4,FFR_up,0.0,0.5
+mFRR boundary case,5,spot,1.0,1.0
+mFRR boundary case,5,mFRR_up,1.0,1.0
+mFRR boundary case,5,mFRR_down,1.0,1.0
+mFRR boundary case,5,aFRR_up,1.0,1.0
+mFRR boundary case,5,aFRR_down,1.0,1.0
+mFRR boundary case,5,FCR-N,1.0,1.0
+mFRR boundary case,5,FCR-D_up,1.0,1.0
+mFRR boundary case,5,FCR-D_down,1.0,1.0
+mFRR boundary case,5,FFR_up,0.0,1.0
+mFRR boundary case,6,spot,1.0,1.0
+mFRR boundary case,6,mFRR_up,1.0,1.0
+mFRR boundary case,6,mFRR_down,1.0,1.0
+mFRR boundary case,6,aFRR_up,1.0,1.0
+mFRR boundary case,6,aFRR_down,1.0,1.0
+mFRR boundary case,6,FCR-N,1.0,1.0
+mFRR boundary case,6,FCR-D_up,1.0,1.0
+mFRR boundary case,6,FCR-D_down,1.0,1.0
+mFRR boundary case,6,FFR_up,0.0,1.0
+mFRR boundary case,7,spot,1.0,1.0
+mFRR boundary case,7,mFRR_up,1.0,1.0
+mFRR boundary case,7,mFRR_down,1.0,1.0
+mFRR boundary case,7,aFRR_up,1.0,1.0
+mFRR boundary case,7,aFRR_down,1.0,1.0
+mFRR boundary case,7,FCR-N,1.0,1.0
+mFRR boundary case,7,FCR-D_up,1.0,1.0
+mFRR boundary case,7,FCR-D_down,1.0,1.0
+mFRR boundary case,7,FFR_up,0.0,1.0
+mFRR boundary case,8,spot,1.0,1.0
+mFRR boundary case,8,mFRR_up,1.0,1.0
+mFRR boundary case,8,mFRR_down,1.0,1.0
+mFRR boundary case,8,aFRR_up,1.0,1.0
+mFRR boundary case,8,aFRR_down,1.0,1.0
+mFRR boundary case,8,FCR-N,1.0,1.0
+mFRR boundary case,8,FCR-D_up,1.0,1.0
+mFRR boundary case,8,FCR-D_down,1.0,1.0
+mFRR boundary case,8,FFR_up,0.0,1.0
+mFRR boundary case,9,spot,0.0,0.0
+mFRR boundary case,9,mFRR_up,0.0,0.0
+mFRR boundary case,9,mFRR_down,0.0,0.0
+mFRR boundary case,9,aFRR_up,0.0,0.0
+mFRR boundary case,9,aFRR_down,0.0,0.0
+mFRR boundary case,9,FCR-N,0.0,0.0
+mFRR boundary case,9,FCR-D_up,0.0,0.0
+mFRR boundary case,9,FCR-D_down,0.0,0.0
+mFRR boundary case,9,FFR_up,0.0,0.0
+mFRR boundary case,10,spot,0.0,0.0
+mFRR boundary case,10,mFRR_up,0.0,0.0
+mFRR boundary case,10,mFRR_down,0.0,0.0
+mFRR boundary case,10,aFRR_up,0.0,0.0
+mFRR boundary case,10,aFRR_down,0.0,0.0
+mFRR boundary case,10,FCR-N,0.0,0.0
+mFRR boundary case,10,FCR-D_up,0.0,0.0
+mFRR boundary case,10,FCR-D_down,0.0,0.0
+mFRR boundary case,10,FFR_up,0.0,0.0
+mFRR boundary case,11,spot,0.0,0.0
+mFRR boundary case,11,mFRR_up,0.0,0.0
+mFRR boundary case,11,mFRR_down,0.0,0.0
+mFRR boundary case,11,aFRR_up,0.0,0.0
+mFRR boundary case,11,aFRR_down,0.0,0.0
+mFRR boundary case,11,FCR-N,0.0,0.0
+mFRR boundary case,11,FCR-D_up,0.0,0.0
+mFRR boundary case,11,FCR-D_down,0.0,0.0
+mFRR boundary case,11,FFR_up,0.0,0.0
+mFRR boundary case,12,spot,0.0,0.0
+mFRR boundary case,12,mFRR_up,0.0,0.0
+mFRR boundary case,12,mFRR_down,0.0,0.0
+mFRR boundary case,12,aFRR_up,0.0,0.0
+mFRR boundary case,12,aFRR_down,0.0,0.0
+mFRR boundary case,12,FCR-N,0.0,0.0
+mFRR boundary case,12,FCR-D_up,0.0,0.0
+mFRR boundary case,12,FCR-D_down,0.0,0.0
+mFRR boundary case,12,FFR_up,0.0,0.0
+mFRR boundary case,13,spot,0.5,0.5
+mFRR boundary case,13,mFRR_up,0.5,0.5
+mFRR boundary case,13,mFRR_down,0.5,0.5
+mFRR boundary case,13,aFRR_up,0.5,0.5
+mFRR boundary case,13,aFRR_down,0.5,0.5
+mFRR boundary case,13,FCR-N,0.5,0.5
+mFRR boundary case,13,FCR-D_up,0.5,0.5
+mFRR boundary case,13,FCR-D_down,0.5,0.5
+mFRR boundary case,13,FFR_up,0.0,0.5
+mFRR boundary case,14,spot,0.5,0.5
+mFRR boundary case,14,mFRR_up,0.5,0.5
+mFRR boundary case,14,mFRR_down,0.5,0.5
+mFRR boundary case,14,aFRR_up,0.5,0.5
+mFRR boundary case,14,aFRR_down,0.5,0.5
+mFRR boundary case,14,FCR-N,0.5,0.5
+mFRR boundary case,14,FCR-D_up,0.5,0.5
+mFRR boundary case,14,FCR-D_down,0.5,0.5
+mFRR boundary case,14,FFR_up,0.0,0.5
+mFRR boundary case,15,spot,0.5,0.5
+mFRR boundary case,15,mFRR_up,0.5,0.5
+mFRR boundary case,15,mFRR_down,0.5,0.5
+mFRR boundary case,15,aFRR_up,0.5,0.5
+mFRR boundary case,15,aFRR_down,0.5,0.5
+mFRR boundary case,15,FCR-N,0.5,0.5
+mFRR boundary case,15,FCR-D_up,0.5,0.5
+mFRR boundary case,15,FCR-D_down,0.5,0.5
+mFRR boundary case,15,FFR_up,0.0,0.5
+mFRR boundary case,16,spot,0.5,0.5
+mFRR boundary case,16,mFRR_up,0.5,0.5
+mFRR boundary case,16,mFRR_down,0.5,0.5
+mFRR boundary case,16,aFRR_up,0.5,0.5
+mFRR boundary case,16,aFRR_down,0.5,0.5
+mFRR boundary case,16,FCR-N,0.5,0.5
+mFRR boundary case,16,FCR-D_up,0.5,0.5
+mFRR boundary case,16,FCR-D_down,0.5,0.5
+mFRR boundary case,16,FFR_up,0.0,0.5
+Hot-start failure case,1,spot,0.5,0.5
+Hot-start failure case,1,mFRR_up,0.0,0.0
+Hot-start failure case,1,mFRR_down,0.5,0.5
+Hot-start failure case,1,aFRR_up,0.5,0.5
+Hot-start failure case,1,aFRR_down,0.5,0.5
+Hot-start failure case,1,FCR-N,0.5,0.5
+Hot-start failure case,1,FCR-D_up,0.5,0.5
+Hot-start failure case,1,FCR-D_down,0.5,0.5
+Hot-start failure case,1,FFR_up,0.0,0.5
+Hot-start failure case,2,spot,0.5,0.5
+Hot-start failure case,2,mFRR_up,0.0,0.0
+Hot-start failure case,2,mFRR_down,0.5,0.5
+Hot-start failure case,2,aFRR_up,0.5,0.5
+Hot-start failure case,2,aFRR_down,0.5,0.5
+Hot-start failure case,2,FCR-N,0.5,0.5
+Hot-start failure case,2,FCR-D_up,0.5,0.5
+Hot-start failure case,2,FCR-D_down,0.5,0.5
+Hot-start failure case,2,FFR_up,0.0,0.5
+Hot-start failure case,3,spot,0.5,0.5
+Hot-start failure case,3,mFRR_up,0.0,0.0
+Hot-start failure case,3,mFRR_down,0.5,0.5
+Hot-start failure case,3,aFRR_up,0.5,0.5
+Hot-start failure case,3,aFRR_down,0.5,0.5
+Hot-start failure case,3,FCR-N,0.5,0.5
+Hot-start failure case,3,FCR-D_up,0.5,0.5
+Hot-start failure case,3,FCR-D_down,0.5,0.5
+Hot-start failure case,3,FFR_up,0.0,0.5
+Hot-start failure case,4,spot,0.5,0.5
+Hot-start failure case,4,mFRR_up,0.0,0.0
+Hot-start failure case,4,mFRR_down,0.5,0.5
+Hot-start failure case,4,aFRR_up,0.5,0.5
+Hot-start failure case,4,aFRR_down,0.5,0.5
+Hot-start failure case,4,FCR-N,0.5,0.5
+Hot-start failure case,4,FCR-D_up,0.5,0.5
+Hot-start failure case,4,FCR-D_down,0.5,0.5
+Hot-start failure case,4,FFR_up,0.0,0.5
+Hot-start failure case,5,spot,1.0,1.0
+Hot-start failure case,5,mFRR_up,0.0,1.0
+Hot-start failure case,5,mFRR_down,1.0,1.0
+Hot-start failure case,5,aFRR_up,1.0,1.0
+Hot-start failure case,5,aFRR_down,1.0,1.0
+Hot-start failure case,5,FCR-N,1.0,1.0
+Hot-start failure case,5,FCR-D_up,1.0,1.0
+Hot-start failure case,5,FCR-D_down,1.0,1.0
+Hot-start failure case,5,FFR_up,0.0,1.0
+Hot-start failure case,6,spot,1.0,1.0
+Hot-start failure case,6,mFRR_up,0.0,1.0
+Hot-start failure case,6,mFRR_down,1.0,1.0
+Hot-start failure case,6,aFRR_up,1.0,1.0
+Hot-start failure case,6,aFRR_down,1.0,1.0
+Hot-start failure case,6,FCR-N,1.0,1.0
+Hot-start failure case,6,FCR-D_up,1.0,1.0
+Hot-start failure case,6,FCR-D_down,1.0,1.0
+Hot-start failure case,6,FFR_up,0.0,1.0
+Hot-start failure case,7,spot,1.0,1.0
+Hot-start failure case,7,mFRR_up,0.0,1.0
+Hot-start failure case,7,mFRR_down,1.0,1.0
+Hot-start failure case,7,aFRR_up,1.0,1.0
+Hot-start failure case,7,aFRR_down,1.0,1.0
+Hot-start failure case,7,FCR-N,1.0,1.0
+Hot-start failure case,7,FCR-D_up,1.0,1.0
+Hot-start failure case,7,FCR-D_down,1.0,1.0
+Hot-start failure case,7,FFR_up,0.0,1.0
+Hot-start failure case,8,spot,1.0,1.0
+Hot-start failure case,8,mFRR_up,0.0,1.0
+Hot-start failure case,8,mFRR_down,1.0,1.0
+Hot-start failure case,8,aFRR_up,1.0,1.0
+Hot-start failure case,8,aFRR_down,1.0,1.0
+Hot-start failure case,8,FCR-N,1.0,1.0
+Hot-start failure case,8,FCR-D_up,1.0,1.0
+Hot-start failure case,8,FCR-D_down,1.0,1.0
+Hot-start failure case,8,FFR_up,0.0,1.0
+Hot-start failure case,9,spot,0.0,0.0
+Hot-start failure case,9,mFRR_up,0.0,0.0
+Hot-start failure case,9,mFRR_down,0.0,0.0
+Hot-start failure case,9,aFRR_up,0.0,0.0
+Hot-start failure case,9,aFRR_down,0.0,0.0
+Hot-start failure case,9,FCR-N,0.0,0.0
+Hot-start failure case,9,FCR-D_up,0.0,0.0
+Hot-start failure case,9,FCR-D_down,0.0,0.0
+Hot-start failure case,9,FFR_up,0.0,0.0
+Hot-start failure case,10,spot,0.0,0.0
+Hot-start failure case,10,mFRR_up,0.0,0.0
+Hot-start failure case,10,mFRR_down,0.0,0.0
+Hot-start failure case,10,aFRR_up,0.0,0.0
+Hot-start failure case,10,aFRR_down,0.0,0.0
+Hot-start failure case,10,FCR-N,0.0,0.0
+Hot-start failure case,10,FCR-D_up,0.0,0.0
+Hot-start failure case,10,FCR-D_down,0.0,0.0
+Hot-start failure case,10,FFR_up,0.0,0.0
+Hot-start failure case,11,spot,0.0,0.0
+Hot-start failure case,11,mFRR_up,0.0,0.0
+Hot-start failure case,11,mFRR_down,0.0,0.0
+Hot-start failure case,11,aFRR_up,0.0,0.0
+Hot-start failure case,11,aFRR_down,0.0,0.0
+Hot-start failure case,11,FCR-N,0.0,0.0
+Hot-start failure case,11,FCR-D_up,0.0,0.0
+Hot-start failure case,11,FCR-D_down,0.0,0.0
+Hot-start failure case,11,FFR_up,0.0,0.0
+Hot-start failure case,12,spot,0.0,0.0
+Hot-start failure case,12,mFRR_up,0.0,0.0
+Hot-start failure case,12,mFRR_down,0.0,0.0
+Hot-start failure case,12,aFRR_up,0.0,0.0
+Hot-start failure case,12,aFRR_down,0.0,0.0
+Hot-start failure case,12,FCR-N,0.0,0.0
+Hot-start failure case,12,FCR-D_up,0.0,0.0
+Hot-start failure case,12,FCR-D_down,0.0,0.0
+Hot-start failure case,12,FFR_up,0.0,0.0
+Hot-start failure case,13,spot,0.5,0.5
+Hot-start failure case,13,mFRR_up,0.0,0.5
+Hot-start failure case,13,mFRR_down,0.5,0.5
+Hot-start failure case,13,aFRR_up,0.5,0.5
+Hot-start failure case,13,aFRR_down,0.5,0.5
+Hot-start failure case,13,FCR-N,0.5,0.5
+Hot-start failure case,13,FCR-D_up,0.5,0.5
+Hot-start failure case,13,FCR-D_down,0.5,0.5
+Hot-start failure case,13,FFR_up,0.0,0.5
+Hot-start failure case,14,spot,0.5,0.5
+Hot-start failure case,14,mFRR_up,0.0,0.5
+Hot-start failure case,14,mFRR_down,0.5,0.5
+Hot-start failure case,14,aFRR_up,0.5,0.5
+Hot-start failure case,14,aFRR_down,0.5,0.5
+Hot-start failure case,14,FCR-N,0.5,0.5
+Hot-start failure case,14,FCR-D_up,0.5,0.5
+Hot-start failure case,14,FCR-D_down,0.5,0.5
+Hot-start failure case,14,FFR_up,0.0,0.5
+Hot-start failure case,15,spot,0.5,0.5
+Hot-start failure case,15,mFRR_up,0.0,0.5
+Hot-start failure case,15,mFRR_down,0.5,0.5
+Hot-start failure case,15,aFRR_up,0.5,0.5
+Hot-start failure case,15,aFRR_down,0.5,0.5
+Hot-start failure case,15,FCR-N,0.5,0.5
+Hot-start failure case,15,FCR-D_up,0.5,0.5
+Hot-start failure case,15,FCR-D_down,0.5,0.5
+Hot-start failure case,15,FFR_up,0.0,0.5
+Hot-start failure case,16,spot,0.5,0.5
+Hot-start failure case,16,mFRR_up,0.0,0.5
+Hot-start failure case,16,mFRR_down,0.5,0.5
+Hot-start failure case,16,aFRR_up,0.5,0.5
+Hot-start failure case,16,aFRR_down,0.5,0.5
+Hot-start failure case,16,FCR-N,0.5,0.5
+Hot-start failure case,16,FCR-D_up,0.5,0.5
+Hot-start failure case,16,FCR-D_down,0.5,0.5
+Hot-start failure case,16,FFR_up,0.0,0.5

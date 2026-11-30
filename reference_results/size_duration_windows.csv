@@ -1,0 +1,5 @@
+storage,D_loss_feasible_max,D_loss_excluded_min,D_efc_feasible_min,efc_excluded
+Cryogenic liquid hydrogen storage,68.57142857142857,240.0,24.0,False
+High-pressure gaseous storage,1714.2857142857142,inf,8.76,False
+Lined rock cavern storage,342.85714285714283,342.85714285714283,876.0,True
+Cryogenic liquid hydrogen storage + gaseous buffer,68.57142857142857,240.0,24.0,False

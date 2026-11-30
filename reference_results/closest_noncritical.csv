@@ -1,0 +1,21 @@
+input,group,kind,config,electrolyzer,storage,decision,baseline,x0,plausible_lo,plausible_hi,switch_value,class_below,class_above,kappa,switch_over_x0,log_margin
+"AEM ramp, consumption increase (%/s)",electrolyzer,point,5,AEM,High-pressure gaseous storage,P2X|FCR-D_down,1.0,10.0,5.0,20.0,1.1469999988530002,0.0,1.0,0.0,0.11469999988530002,0.940436583
+"AEM ramp, consumption reduction (%/s)",electrolyzer,point,5,AEM,High-pressure gaseous storage,P2X|FCR-D_up,1.0,10.0,5.0,20.0,1.1469999988530002,0.0,1.0,0.0,0.11469999988530002,0.940436583
+"AWE ramp, consumption increase (%/s)",electrolyzer,point,6,AWE,High-pressure gaseous storage,P2X|FCR-D_down,1.0,4.0,3.2,5.0,1.1469999988530002,0.0,1.0,0.0,0.28674999971325005,0.542496574
+"AWE ramp, consumption reduction (%/s)",electrolyzer,point,6,AWE,High-pressure gaseous storage,P2X|FFR_up,1.0,25.0,16.75,37.5,7.692307684615385,0.0,1.0,0.0,0.3076923073846154,0.511883361
+Cryogenic liquid hydrogen storage + gaseous buffer: compressor minimum load (%),storage,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,50.0,25.0,50.0,90.00000001000001,0.5,0.0,0.0,1.8000000002,0.255272505
+Cryogenic liquid hydrogen storage + gaseous buffer: cycling capability (1/a),storage,point,13,AEM,Cryogenic liquid hydrogen storage + gaseous buffer,P2X|FCR-D_down,0.5,365.0,182.5,730.0,91.249999999,0.0,0.5,0.0,0.24999999999726027,0.602059991
+Cryogenic liquid hydrogen storage: charging-path ramp (%/s),storage,point,1,AEM,Cryogenic liquid hydrogen storage,P2X|FCR-N,0.0,0.0028,0.0014,0.0056,0.010499999895,0.0,0.5,0.0,3.7499999625000004,0.574031263
+Cryogenic liquid hydrogen storage: cycling capability (1/a),storage,point,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,365.0,182.5,730.0,91.249999999,0.0,0.5,0.0,0.24999999999726027,0.602059991
+Cryogenic liquid hydrogen storage: discharging-path start-up (min),storage,point,1,AEM,Cryogenic liquid hydrogen storage,X2P|mFRR_up,0.0,40.0,20.0,80.0,12.500000001000002,0.5,0.0,0.0,0.31250000002500006,0.505149978
+H-APC ramp (%/s),H-APC (stress),point,1,AEM,Cryogenic liquid hydrogen storage,X2P|FCR-D_down,0.5,100.0,1.0,100.0,0.5734999994265001,0.0,0.5,0.0,0.005734999994265001,2.241466578
+High-pressure gaseous storage: compressor minimum load (%),storage,point,5,AEM,High-pressure gaseous storage,P2X|FCR-D_down,1.0,50.0,25.0,50.0,90.00000001000001,1.0,0.0,0.0,1.8000000002,0.255272505
+High-pressure gaseous storage: cycling capability (1/a),storage,point,8,SOE,High-pressure gaseous storage,P2X|FCR-D_up,1.0,1000.0,670.0,1500.0,151.8197573646846,0.5,1.0,0.0,0.1518197573646846,0.818671707
+"PEM ramp, consumption increase (%/s)",electrolyzer,point,7,PEM,High-pressure gaseous storage,P2X|FCR-D_down,1.0,7.4,5.920000000000001,9.25,1.1469999988530002,0.0,1.0,0.0,0.154999999845,0.809668302
+"PEM ramp, consumption reduction (%/s)",electrolyzer,point,7,PEM,High-pressure gaseous storage,P2X|FFR_up,1.0,50.0,40.0,62.5,7.692307684615385,0.0,1.0,0.0,0.1538461536923077,0.812913357
+"SOE ramp, consumption increase (%/s)",electrolyzer,point,8,SOE,High-pressure gaseous storage,P2X|FCR-D_down,0.0,0.56,0.28,1.12,1.1469999988530002,0.0,1.0,0.0,2.0482142836660717,0.31137539
+"SOE ramp, consumption reduction (%/s)",electrolyzer,point,8,SOE,High-pressure gaseous storage,P2X|FFR_up,1.0,50.0,25.0,100.0,7.692307684615385,0.0,1.0,0.0,0.1538461536923077,0.812913357
+"Threshold: N_EFC,min (1/a)",threshold,point,9,AEM,Lined rock cavern storage,P2X|FCR-D_down,0.0,91.25,45.625,182.5,12.000000001000002,0.5,0.0,0.0,0.1315068493260274,0.881051627
+Threshold: TRL_req,threshold,point,8,SOE,High-pressure gaseous storage,P2X|FCR-D_up,1.0,6.0,5.0,7.0,8.0,1.0,0.5,0.0,1.3333333333333333,0.124938737
+Threshold: loss limit epsilon (%),threshold,point,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,1.0,0.5,2.0,0.25644230669230766,0.0,0.5,0.0,0.25644230669230766,0.591010325
+Threshold: t_hold (h),threshold,point,1,AEM,Cryogenic liquid hydrogen storage,P2X|spot,0.5,0.0,0.0,168.0,178.45384639384622,0.5,0.0,0.0,,
